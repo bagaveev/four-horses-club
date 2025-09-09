@@ -1,0 +1,49 @@
+@font-face {
+    font-family: 'Merriweather';
+    src: local('Merriweather Regular'),
+    local('Merriweather-Regular'),
+    url('../fonts/Merriweather/merriweather-v33-cyrillic_latin-regular.woff2') format('woff2');
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Merriweather';
+    src: local('Merriweather Bold'),
+    local('Merriweather-Bold'),
+    url('../fonts/Merriweather/merriweather-v33-cyrillic_latin-700.woff2') format('woff2');
+    font-weight: 700;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Golos Text';
+    src: local('Golos Text Regular'),
+    local('GolosText-Regular'),
+    url('../fonts/GolosText/golos-text-v6-cyrillic_latin-regular.woff2') format('woff2');
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Golos Text';
+    src: local('Golos Text Medium'),
+    local('GolosText-Medium'),
+    url('../fonts/GolosText/golos-text-v6-cyrillic_latin-500.woff2') format('woff2');
+    font-weight: 500;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Golos Text';
+    src: local('Golos Text SemiBold'),
+    local('GolosText-SemiBold'),
+    url('../fonts/GolosText/golos-text-v6-cyrillic_latin-600.woff2') format('woff2');
+    font-weight: 600;
+    font-style: normal;
+    font-display: swap;
+}

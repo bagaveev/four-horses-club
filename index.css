@@ -1,0 +1,157 @@
+
+:root {
+    --bg: #E9DED4;
+    --text: #313131;
+    --border: #D0D0D0;
+    --white: #FFFFFF;
+    --white-90: rgba(255, 255, 255, 0.9);
+    --gray: #D6D6D6;
+    --light-gray: #D9D9D9;
+    --red: #F54932;
+    --black: #1F1F1F;
+    --orange: #FBCE51;
+    --blue: #3057A2;
+    --ticker-speed: 50s;
+}
+
+*, *::before, *::after {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+html, body {
+    height: 100%;
+}
+
+body, h1, h2, h3, h4, p {
+    margin: 0;
+}
+
+img, picture {
+    max-width: 100%;
+    display: block;
+}
+
+body {
+    font-family: system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, Noto Sans, Helvetica, Arial, "Apple Color Emoji", "Segoe UI Emoji";
+    color: var(--text);
+}
+
+.container {
+    width: 100%;
+    max-width: 1366px;
+    margin: 0 auto;
+    padding: 0 72px;
+}
+
+footer {
+    background-color: var(--bg);
+    padding: 40px 0 72px;
+}
+
+footer p {
+    font-family: 'Golos Text', sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 1.2;
+    color: var(--black);
+    opacity: 0.6;
+}
+
+footer p cite {
+    font-style: normal;
+}
+
+h2 {
+    font-family: 'Merriweather', serif;
+    font-size: 54px;
+    line-height: 1.2;
+    font-weight: 400;
+    color: var(--text);
+    text-transform: uppercase;
+    word-break: break-word;
+}
+
+h3 {
+    font-family: 'Merriweather', serif;
+    font-size: 36px;
+    line-height: 1.35;
+    font-weight: 400;
+    color: var(--text);
+    text-transform: uppercase;
+    word-break: break-word;
+}
+
+h3 .important {
+    color: var(--red);
+    font-weight: 700;
+}
+
+p.description, span.description {
+    font-family: 'Golos Text', sans-serif;
+    font-size: 20px;
+    font-weight: 400;
+    line-height: 1.2;
+    color: var(--blue);
+}
+
+.switcher__button {
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    background-color: var(--text);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.switcher__button.disabled {
+    background-color: var(--gray);
+}
+
+.switcher__button:not(.disabled):hover {
+    background-color: var(--orange);
+}
+
+
+.switcher__button.switcher__button_left svg {
+    transform: translateX(-18%);
+}
+
+.switcher__button.switcher__button_right svg {
+    transform: translateX(18%);
+}
+
+@media (max-width: 1024px) {
+    .container {
+        padding: 0 36px;
+    }
+}
+
+@media (max-width: 767px) {
+    .container {
+        padding: 0 20px;
+    }
+
+    footer {
+        padding: 40px 0 60px;
+    }
+
+    h2 {
+        font-size: 36px;
+    }
+
+    h3 {
+        font-size: 28px;
+    }
+
+    p.description, span.description {
+        font-size: 18px;
+    }
+}
+

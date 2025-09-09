@@ -1,0 +1,165 @@
+.info {
+    background-color: var(--white);
+    padding: 64px 0 200px;
+}
+
+.info .info__inner {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+
+.info .info__img {
+    position: relative;
+    min-width: 400px;
+}
+
+.info .info__img__item {
+    display: block;
+    max-width: 100%;
+    height: auto;
+}
+
+.info .info__img::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    background-image: image-set(
+            url('../images/info/bg.png') 1x,
+            url('../images/info/bg@2x.png') 2x
+    );
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    mix-blend-mode: color-burn;
+}
+
+.info__content {
+    max-width: 704px;
+}
+
+.info .info__table {
+    margin: 60px 0 48px;
+}
+
+.info .info__table .info__table__line {
+    display: flex;
+}
+
+.info .info__table .info__table__line__title {
+    width: 100%;
+    max-width: 306px;
+    font-family: 'Golos Text', sans-serif;
+    font-size: 20px;
+    font-weight: 400;
+    line-height: 1.2;
+    color: var(--text);
+    padding-top: 16px;
+    padding-bottom: 16px;
+    padding-right: 16px;
+    opacity: 0.7;
+    border-right: 2px solid var(--border);
+    display: flex;
+    align-items: center;
+}
+
+.info .info__table .info__table__line__text {
+    width: 100%;
+    font-family: 'Golos Text', sans-serif;
+    font-size: 20px;
+    font-weight: 600;
+    line-height: 1.2;
+    color: var(--text);
+    padding-left: 16px;
+    padding-top: 16px;
+    padding-bottom: 16px;
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.info .info__table .info__table__line__text .crossed {
+    position: relative;
+    margin-right: 12px;
+    flex-shrink: 0;
+}
+
+.info .info__table .info__table__line__text .crossed::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: 54%;
+    height: 2px;
+    background-color: var(--red);
+    border-radius: 9999px;
+}
+
+.info .info__table .info__table__line:not(:last-child) .info__table__line__title, .info .info__table .info__table__line:not(:last-child) .info__table__line__text {
+    border-bottom: 2px solid var(--border);
+}
+
+.info .info__table .info__table__line:first-child .info__table__line__title, .info .info__table .info__table__line:first-child .info__table__line__text {
+    padding-top: 0;
+}
+
+.info .info__table .info__table__line:last-child .info__table__line__title, .info .info__table .info__table__line:last-child .info__table__line__text {
+    padding-bottom: 0;
+}
+
+
+@media (max-width: 1024px) {
+    .info .info__inner {
+        flex-direction: column;
+        gap: 24px;
+    }
+
+    .info .info__content {
+        align-self: flex-start;
+    }
+
+    .info .info__table {
+        margin: 44px 0 40px;
+    }
+}
+
+@media (max-width: 767px) {
+    .info {
+        padding: 34px 0 120px
+    }
+}
+
+@media (max-width: 599px) {
+    .info .info__table .info__table__line {
+        gap: 12px;
+        border-bottom: 2px solid var(--border);
+        padding-top: 16px;
+        padding-bottom: 16px;
+        flex-wrap: wrap;
+    }
+
+    .info .info__table .info__table__line:first-child {
+        padding-top: 0;
+    }
+
+    .info .info__table .info__table__line:last-child {
+        padding-bottom: 0;
+        border: none;
+    }
+
+    .info .info__table .info__table__line__title, .info .info__table .info__table__line__text{
+        border: none;
+        padding: 0;
+        width: auto;
+    }
+
+    .info .info__table .info__table__line:not(:last-child) .info__table__line__title, .info .info__table .info__table__line:not(:last-child) .info__table__line__text {
+        border: none;
+    }
+
+    .info .info__img{
+        min-width: auto;
+    }
+}
